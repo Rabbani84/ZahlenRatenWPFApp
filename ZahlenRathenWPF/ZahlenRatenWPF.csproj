@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>imag (1).ico</ApplicationIcon>
+    <PackageIcon>imag.png</PackageIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="imag.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="imag (1).ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Extended.Wpf.Toolkit" Version="5.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="imag.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="imag.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>
